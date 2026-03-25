@@ -8,7 +8,7 @@
   "MaximumStorageCacheSize" : 128,
   "LuaScripts" : [
   ],
-  "Plugins" : [ 
+  "Plugins" : [
     "/usr/share/orthanc/plugins", "/usr/local/share/orthanc/plugins"
   ],
   "ConcurrentJobs" : 2,
@@ -38,9 +38,9 @@
     "EnableWado": true,
     "WadoRoot": "/wado",
     "Ssl": true,
-    "QidoCaseSensitive": false,
-    "Host": "orthanc.sightify.online",
-    "PublicRoot": "/dicom-web/"
+    "QidoCaseSensitive": true,
+    "Host": "ohif.sightify.online",
+    "PublicRoot": "/orthanc/dicom-web/"
   },
 
   "Cors": {
@@ -68,7 +68,6 @@
   "DicomAlwaysAllowMove" : false,
   "DicomCheckModalityHost" : false,
   "DicomModalities" : {
-      // "MAPDRX" : [ "MAPDR", "127.0.0.1", 11112]
   },
   "DicomModalitiesInDatabase" : false,
   "DicomEchoChecksFind" : false,
@@ -85,11 +84,8 @@
   "HttpsVerifyPeers" : true,
   "HttpsCACertificates" : "/etc/ssl/certs/ca-certificates.crt",
 "UserMetadata" : {
-    // "Sample" : 1024
   },
   "UserContentType" : {
-    // "sample" : 1024
-    // "sample2" : [ 1025, "application/pdf" ]
   },
   "StableAge" : 60,
   "StrictAetComparison" : false,
@@ -136,5 +132,4 @@
     "W001_TagsBeingReadFromStorage": true,
     "W002_InconsistentDicomTagsInDb": true
   }
-
 }
