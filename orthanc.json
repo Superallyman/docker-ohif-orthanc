@@ -37,15 +37,15 @@
     "Root": "/dicom-web/",
     "EnableWado": true,
     "WadoRoot": "/wado",
-    "Ssl": false,
+    "Ssl": true,
     "QidoCaseSensitive": false,
     "Host": "orthanc.sightify.online",
     "PublicRoot": "/dicom-web/"
   },
 
   "Cors": {
-    "AllowedOrigins": ["https://ohif.sightify.online"],
-    "AllowedHeaders": ["Authorization", "Content-Type", "Accept"],
+    "AllowedOrigins": ["https://ohif.sightify.online", "http://localhost:3000"],
+    "AllowedHeaders": ["Authorization", "Content-Type", "Accept", "X-Requested-With"],
     "AllowedMethods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"]
   },
 
