@@ -12,7 +12,7 @@ docker network create pacs
 
 *** Clone This Repo
 #+begin_src bash
-git clone https://github.com/hyper4saken/ohif-orthanc.git
+git clone https://github.com/Superallyman/docker-ohif-orthanc.git
 cd ohif-orthanc
 docker-compose up -d
 #+end_src
