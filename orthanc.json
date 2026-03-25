@@ -44,7 +44,7 @@
   },
 
   "Cors": {
-    "AllowedOrigins": ["https://ohif.sightify.online", "http://localhost:3000"],
+    "AllowedOrigins": ["https://ohif.sightify.online", "https://orthanc.sightify.online", "http://localhost:3000"],
     "AllowedHeaders": ["Authorization", "Content-Type", "Accept", "X-Requested-With"],
     "AllowedMethods": ["GET", "POST", "PUT", "DELETE", "OPTIONS"]
   },
